@@ -51,10 +51,14 @@ import { sound } from '@pixi/sound';
     background.height = background.width / bgAspectRatio
   } else {
     console.log("Fit to height")
-    const offset = (background.width - window.innerWidth) / 2
     background.height = window.innerHeight
     background.width = background.height * bgAspectRatio
+    const offset = Math.abs(background.width - window.innerWidth) / 2
     background.x = -offset
+    console.log("window: ", window.innerWidth)
+    console.log("app canvas: ", app.canvas.width)
+    console.log("background: ", background.width)
+    console.log("offset: ", offset)
   }
 
   const pondContainer = new Container();

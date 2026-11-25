@@ -28,7 +28,9 @@ export class Fish extends Container {
 
     this.addChild(this.fishView);
 
-    if (window.innerWidth < 1024) {
+    if(window.innerWidth < 500){
+      this._sizeFactor = 0.3
+    } else if (window.innerWidth < 1024) {
       this._sizeFactor = 0.5
     } else {
       this._sizeFactor = 1
