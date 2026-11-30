@@ -37,7 +37,7 @@ export class Fish extends Container {
     }
 
     this._sociallvl = sociallvl;
-    this._speed = this._speed * speed * this._sizeFactor / 2
+    this._speed = this._speed * speed * this._sizeFactor / 3
     this._anxiety = (anxietylvl - 1) / 4
     this._sleepTime = sleephabits
     this._sleepCutoff = (this._sleepTime + sleeplength * 2) % 24
